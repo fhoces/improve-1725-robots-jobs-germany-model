@@ -1,0 +1,15 @@
+choice	what we do	where it comes from	effect on the main number
+version of the targets	the package's (article of 2022), computed from its raw files	package; the working paper of 2019 prints other values for three targets	with the printed targets of 2019: 1.63 and 3.41
+low-skilled unemployment and income	plain mean of the two lower education groups, not weighted by their size	do-files on unemployment (line 31) and income (line 33)	not tested
+row above inside a year	order of the file kept; the low-skilled mean is read from the row above	do-files on unemployment (lines 31 to 34) and income (lines 33 to 37)	none seen: typed targets come out
+return to skill	mean of the five yearly ratios of mean equivalised net income	do-file on income, lines 12, 37 and 38	none
+single precision	generate and egen store float, as in Stata	Stata's default storage type	below 0.000001 job
+rates retyped by hand	not repeated: our unrounded values go on	workbook, sheet Calculation; first block of the worksheets	below 0.000001 job
+age group of the manufacturing share	15 to 64, as in the file	file of the package; the paper's footnote says 16 to 64	not tested
+vacancies by skill	mean of 20 quarters times the mean of five fourth-quarter shares; high-skilled = 100 minus the low-skilled share	workbook, sheets 1, 6 and Calculation	none
+unit of robots	7.6 robots per thousand workers enters beside employment as a share of the population (0.68), with no conversion	worksheets; Table 1 of the paper	counted per worker (0.0076) the pair is 0.17 lost and 0.03 created
+solver and starting points	scipy root (hybrid Powell), first solution that is reached; five starts, and 16 for each equilibrium	ours; the worksheets give no start	none: all starts end at the same solution, also without a solver
+reading of 'four digits' in the match rule	four significant digits: gap below 0.000005 points	log of this work, before any run	none
+replacement ratio	flow income of the unemployed over the wage	worksheets; the paper prints no formula	over the price of the good made by the worker: 1.86 lost and 3.59 created
+change in employment	points of the whole population (both skills together), not of each skill group	worksheets; Section 5 of the paper speaks of the employment ratio of each skill	in points of each skill group: 2.25 lost and 13.16 created
+from points to jobs	change in points, times 10, over the manufacturing share (0.1975)	worksheets; Section 5 of the paper, in words	none

@@ -1,0 +1,7 @@
+name,value,where
+target_k,1.45,"Table 2, page 18"
+target_theta_l,0.2743,"Table 2, page 18"
+target_theta_h,0.5876,"Table 2, page 18"
+target_ul,0.0863,"Table 2, page 18"
+target_uh,0.0242,"Table 2, page 18"
+target_share,0.198,"Section 5, page 19"

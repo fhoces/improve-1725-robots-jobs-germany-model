@@ -1,0 +1,12 @@
+condition	paper	our function (code/model.py)	place in the authors' Maple worksheets for Germany (number of the stored entry)	difference
+matching function	Equation 17	find_rate, fill_rate	calibration sheet 9614 to 9626; steady-state sheet 4975 to 4987	the efficiency xi = 1 is not written in the worksheet
+prices of the two intermediate goods	Equations 2 and 3; derived in the online appendix, A.1	prices	calibration sheet 9630, 9634; steady-state sheet 5015, 5019	none
+wage	Equation 10; online appendix, A.2	wage	calibration sheet 9638, 9642, 9650, 9654; steady-state sheet 4991, 4995, 5003, 5007	none
+free entry (labor demand)	Equations 11 and 12	job_creation	calibration sheet 9676, 9680; steady-state sheet 5025, 5029	none
+unemployment rates	Equations 13 and 14	unemployment_rate	calibration sheet 9664, 9668; steady-state sheet 5037, 5045	none
+employment	Equations 15 and 16	employment	steady-state sheet 5041, 5049; inside the prices in the calibration sheet	none
+replacement ratios	Table 2, no formula printed	seven_residuals, first two	calibration sheet 9672, 9684	the paper does not print it: flow income over wage
+return to skill	Table 2, no formula printed	seven_residuals, third	calibration sheet 9688	the paper does not print it: high wage over low wage
+output and capital	Equations 1 and 21	equilibrium	steady-state sheet 5057, 5061	none
+jobs per robot	Section 5, page 19, in words	pair	steady-state sheet 5101 to 5113	the paper prints no formula: change in points, times 10, over the manufacturing share
+solver	not stated	calibrate, equilibrium	calibration sheet 9692; steady-state sheet 5065	fsolve in Maple with no start value and no range; scipy root here

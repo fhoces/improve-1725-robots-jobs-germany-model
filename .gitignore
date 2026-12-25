@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+*.7z
+*.maple
+*.xlsx
+*.do
+*_Data.csv
+stored_values.csv
+.DS_Store

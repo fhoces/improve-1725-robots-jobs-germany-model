@@ -1,0 +1,6 @@
+Fri Dec 25 11:04:45 PST 2026
+lfsa_urgaed: 15 of 15 cells equal (Eurostat's table last updated 2026-12-10)
+lfsa_pgaed: 15 of 15 cells equal (Eurostat's table last updated 2026-12-10)
+ilc_di08: 15 of 15 cells equal (Eurostat's table last updated 2026-12-08)
+lfsq_egan2: 40 of 40 cells equal (Eurostat's table last updated 2026-12-11)
+exit 0

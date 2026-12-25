@@ -1,0 +1,6 @@
+run	change_low_points	change_high_points	jobs_low	jobs_high
+main run	-0.03290538	0.06757001	-1.66607238	3.42121877
+targets as typed in the worksheet	-0.03290538	0.06757000	-1.66607237	3.42121872
+seven parameters as stored	-0.03290538	0.06757000	-1.66607237	3.42121872
+targets printed in the working paper of 2019	-0.03218540	0.06756223	-1.62552502	3.41223404
+targets of 2019, share from the raw file	-0.03218540	0.06756223	-1.62961773	3.42082528

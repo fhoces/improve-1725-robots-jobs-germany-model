@@ -1,0 +1,8 @@
+Fri Dec 25 11:02:54 PST 2026
+replace_low 1.276e-10
+replace_high -1.248e-10
+skill_return 4.550e-10
+u_low 3.853e-13
+u_high 3.999e-12
+entry_low 3.174e-10
+entry_high -3.157e-10

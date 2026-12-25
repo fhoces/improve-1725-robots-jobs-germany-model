@@ -1,0 +1,37 @@
+FROZEN Fri Dec 25 11:02:00 PST 2026   Study 1725, builder. Written before any run of our code.
+
+Main number: Germany, one more robot per thousand workers (7.6 to 8.6): low-skilled manufacturing jobs lost and high-skilled ones created, per robot.
+Printed: 1.66 lost, 3.42 created (working paper of 2019, abstract and page 19). Stored in the package: changes -0.03290539 and 0.06757000 points, pair -1.66607 and 3.42122.
+
+Match rule, word for word from the plan:
+"both numbers of the pair round to 1.66 or 1.67 and to 3.42, and both changes agree with the stored values at four digits. The paper prints 1.66 where its own stored value rounds to 1.67."
+Reading of "four digits", fixed now: four significant digits, that is a gap below 0.000005 percentage points for each change.
+
+What counts as the main run, fixed now: every target computed by our code from the raw files in the package (Eurostat, the IAB vacancy tables in Germany.xlsx),
+not rounded; the replacement ratios and the other parameters as printed in Tables 1 and 2 of the paper; the seven parameters solved by us; then the two solutions.
+Side runs, reported whatever they give: (a) the targets as typed in the worksheet, (b) the seven parameters as stored, (c) the targets printed in Table 2 of the working paper of 2019.
+
+Checks
+ 1 targets against the typed ones: gap below half a unit of the last typed digit
+ 2 stored solution of the seven parameters in our seven equations, with the typed targets, BEFORE any solving: each residual zero to six digits (below 0.0000005).
+   Also: the stored solutions for 7.6 and 8.6 robots in our equations of the equilibrium.
+ 3 our seven parameters against the stored ones: six significant digits
+ 4 the pair, by the rule above
+ 5 other starting points give the same solution; a closed form of the calibration gives it too
+Tests that must fail: stored parameters with one changed by 0.1 percent (check 2); skills swapped (check 2); high-skilled targets given to the low-skilled (check 3);
+ a flat answer, no change (check 4); sigma 1/2 in place of 1/3 (check 4); robots 7.6 to 8.6 counted per worker, 0.0076 to 0.0086 (check 4).
+
+Choices the code leaves open
+ - Stata single precision: a new variable is stored as float unless the code says double. generate and egen make float; destring makes double. We follow it (numpy float32).
+ - The do-files take the low-skilled mean from the row above ([_n-1]) after "bysort year" with ties inside a year. We keep the order of the file.
+ - Maple's fsolve is called with no start value and no range. We solve with scipy from several starting points.
+ - Maple works with 10 digits; we work with double precision.
+ - Robots enter the production function as 7.6 beside an employment of 0.68 of the population, as in the worksheet.
+
+Already seen of the result: everything stored in the package (decoded worksheets) and the arithmetic of the scoring agent on the wiki page, which found the typed targets again.
+Equations of the paper and of the worksheets were compared by reading; no difference found. No model of ours has been run.
+
+ADDED AFTER THE FIRST RUN (Fri Dec 25 11:04:03 PST 2026); nothing above was changed.
+First run: the match rule is met. Three targets miss their frozen tolerance at the last typed digit: theta_l, theta_h (2.6e-8 and 3.4e-8 relative) and share (1.7e-8).
+The main run stays as it was. A second look (lines 1b) was added: the two ratios agree in the workbook's own arithmetic (double precision, with
+the rates and the labor force as typed there), and the share is the same single-precision number. The three are still reported as missed.

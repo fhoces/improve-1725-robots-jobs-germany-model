@@ -1,0 +1,67 @@
+passed  1 target  k: 1.482288122, relative gap 1e-08
+passed  1 target  ul: 0.08630000114, relative gap 1e-08
+passed  1 target  uh: 0.02420000076, relative gap 3e-08
+MISSED  1 target  theta_l: 0.2062476346, relative gap 2.6e-08
+MISSED  1 target  theta_h: 0.5281356123, relative gap 3.4e-08
+passed  1 target  labor_force_l: 39102.98047, relative gap 1e-08
+passed  1 target  labor_force_h: 12542.12012, relative gap 1e-08
+MISSED  1 target  share: 0.1975027323, relative gap 1.7e-08
+passed  1b in the arithmetic of the workbook  theta_l: 0.2062476398, relative gap 1e-09
+passed  1b in the arithmetic of the workbook  theta_h: 0.5281356338, relative gap 7e-09
+passed  1b as single-precision numbers  share: 0.19750273, relative gap 0e+00
+passed  2 stored solution in our equations  low-skill replacement ratio: 1.3e-10, expected: 0
+passed  2 stored solution in our equations  high-skill replacement ratio: -1.2e-10, expected: 0
+passed  2 stored solution in our equations  return to skill: 4.6e-10, expected: 0
+passed  2 stored solution in our equations  low-skill unemployment: 3.9e-13, expected: 0
+passed  2 stored solution in our equations  high-skill unemployment: 4.0e-12, expected: 0
+passed  2 stored solution in our equations  free entry, low-skilled: 3.2e-10, expected: 0
+passed  2 stored solution in our equations  free entry, high-skilled: -3.2e-10, expected: 0
+passed  2 stored equilibrium in our equations  free entry, low-skilled, 7.6 robots: -7.1e-11, expected: 0
+passed  2 stored equilibrium in our equations  free entry, high-skilled, 7.6 robots: -9.0e-10, expected: 0
+passed  2 stored equilibrium in our equations  free entry, low-skilled, 8.6 robots: -6.6e-11, expected: 0
+passed  2 stored equilibrium in our equations  free entry, high-skilled, 8.6 robots: -7.1e-10, expected: 0
+passed  3 parameter  hh: 0.634287798, relative gap 4e-08
+passed  3 parameter  hl: 0.9953893631, relative gap 2e-08
+passed  3 parameter  gamma: 0.875791976, relative gap 2e-09
+passed  3 parameter  sh: 0.01802300872, relative gap 2e-08
+passed  3 parameter  sl: 0.04289450548, relative gap 1e-09
+passed  3 parameter  zh: 0.8957864464, relative gap 1e-08
+passed  3 parameter  zl: 0.604326806, relative gap 5e-09
+passed  3 equilibrium  L before: 0.6761379992, relative gap 1e-09
+passed  3 equilibrium  L after: 0.6758089453, relative gap 1e-09
+passed  3 equilibrium  H before: 0.2537079998, relative gap 8e-10
+passed  3 equilibrium  H after: 0.2543836999, relative gap 4e-10
+passed  3 equilibrium  ul before: 0.08630000114, relative gap 1e-08
+passed  3 equilibrium  ul after: 0.08674466851, relative gap 1e-08
+passed  3 equilibrium  uh before: 0.02420000076, relative gap 3e-08
+passed  3 equilibrium  uh after: 0.0216011544, relative gap 3e-08
+passed  3 equilibrium  wl before: 0.8511645155, relative gap 5e-09
+passed  3 equilibrium  wl after: 0.8486343516, relative gap 5e-09
+passed  3 equilibrium  wh before: 1.261671051, relative gap 1e-08
+passed  3 equilibrium  wh after: 1.353177199, relative gap 1e-08
+passed  3 equilibrium  Y before: 11.57413254, relative gap 3e-09
+passed  3 equilibrium  Y after: 12.91198357, relative gap 3e-09
+passed  4 RULE, four digits  change_l: -0.03290538, relative gap 3e-07
+passed  4 RULE, four digits  change_h: 0.06757001, relative gap 1e-07
+passed  4 RULE, pair rounds to 1.66 or 1.67 and to 3.42  jobs per robot: -1.66607 and 3.42122, relative gap 2e-06 and 3e-07
+passed  5 other starts, calibration  5 of 5 starts end at a solution: largest gap 6e-14, expected: same solution
+passed  5 calibration solved step by step  seven parameters: largest gap 1e-15, expected: same solution
+passed  5 other starts, equilibrium  7.6 robots, 16 of 16 starts end at a solution: largest gap 2e-16, expected: same solution
+passed  5 other starts, equilibrium  8.6 robots, 16 of 16 starts end at a solution: largest gap 2e-16, expected: same solution
+
+Tests that must fail (each line says whether the check caught the error)
+caught  stored hh raised by 0.1 percent (check 2): largest residual 4.6e-04
+caught  stored hl raised by 0.1 percent (check 2): largest residual 4.5e-04
+caught  stored gamma raised by 0.1 percent (check 2): largest residual 1.1e-02
+caught  stored sh raised by 0.1 percent (check 2): largest residual 2.4e-05
+caught  stored sl raised by 0.1 percent (check 2): largest residual 7.9e-05
+caught  stored zh raised by 0.1 percent (check 2): largest residual 1.0e-03
+caught  stored zl raised by 0.1 percent (check 2): largest residual 9.5e-04
+caught  skills swapped in the stored parameters (check 2): largest residual 2.9e-01
+caught  low-skilled given the high-skilled targets (check 3): cost of a low-skilled vacancy 0.4355
+caught  no change at all (check 4): 0 and 0 jobs
+caught  sigma 1/2 in place of 1/3 (check 4): -1.243 and 2.661 jobs
+caught  robots counted per worker, 0.0076 to 0.0086 (check 4): -0.173 and 0.033 jobs
+
+RESULT: no check failed; missed at the last digit typed by the authors: theta_l, theta_h, share (see 1b)
+MATCH RULE: met
