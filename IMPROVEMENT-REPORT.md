@@ -5,8 +5,8 @@
 | Study | Technological Unemployment Revisited: Automation in a Search and Matching Framework |
 | Authors | Dario Cords and Klaus Prettner, 2022 |
 | Version used | Text: GLO Discussion Paper 308 (2019), https://hdl.handle.net/10419/191611. Code and data: supplementary data of the article in Oxford Economic Papers 74(1), https://doi.org/10.1093/oep/gpab022. The article itself was not read (paywall) |
-| Census score before | 4 of 7: code and data published, licensed software needed (Maple; Stata for the targets) |
-| Census score after | 7 of 7: the main result runs again with free software, and the targets that the authors made from data are computed again from the raw files; marks "our translation; our code for the model; replacement ratios and other parameters as printed" |
+| Census score before | 3 of 6: code and data published, licensed software needed (Maple; Stata for the targets) |
+| Census score after | 6 of 6: the main result runs again with free software, and the targets that the authors made from data are computed again from the raw files; marks "our translation; our code for the model; replacement ratios and other parameters as printed" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6 (code, checks, this report), under the census project's improvement protocol |
 | Cost | 4.95 dollars at API list prices: 2.54 for the searches, the code and its checks and 2.41 for the second check and this repository |
