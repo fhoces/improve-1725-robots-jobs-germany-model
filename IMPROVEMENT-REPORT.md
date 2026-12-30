@@ -110,3 +110,7 @@ Results go to `out/`. Without `stored_values.csv` the main result is computed an
 None of the authors' files is included. `code/`: the programs, the printed parameters and the template. `inputs/SOURCES.tsv`: the list of files
 to fetch. `out/`: targets, parameters, steady states, main result, side runs, checks, choices and equations. `log/frozen.txt`: the match rule and
 the tests as set before the first run, with a dated note on what was added after it. `test/first_check.py`: the stored solution in our equations.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
